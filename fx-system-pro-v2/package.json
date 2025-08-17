@@ -1,0 +1,23 @@
+{
+  "name": "fx-system-pro-v2",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "start": "node --env-file=.env --enable-source-maps --experimental-default-type=module dist/index.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.39.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "exceljs": "^4.3.0",
+    "express": "^5.0.0",
+    "openai": "^4.28.1"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.1",
+    "tsx": "^3.12.7",
+    "typescript": "^5.4.5"
+  }
+}
