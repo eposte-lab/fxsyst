@@ -1,0 +1,2 @@
+# fxsyst
+fx testing strategy
